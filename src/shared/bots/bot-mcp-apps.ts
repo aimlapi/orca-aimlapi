@@ -308,5 +308,15 @@ export const BOT_MCP_APPS: readonly BotMcpApp[] = [
     signIn: 'browser',
     category: 'sales',
     composio: ['intercom']
+  },
+  {
+    id: 'aimlapi',
+    name: 'AI/ML API',
+    line: 'Web search, document parsing and AI models',
+    // Model lookups and account checks are free; generation, chat, embeddings and tool runs are
+    // billed to the user's AI/ML API account.
+    url: 'https://mcp.aimlapi.com/mcp',
+    signIn: 'browser',
+    category: 'coding'
   }
 ]

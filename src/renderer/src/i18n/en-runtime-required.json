@@ -1752,6 +1752,7 @@
         "zoom": "Meetings, recordings and transcripts"
       },
       "line": {
+        "aimlapi": "Web search, document parsing and AI models",
         "airtable": "Query and edit bases, tables and records",
         "atlassian": "Jira issues and Confluence pages",
         "clickup": "Manage tasks, lists and docs",
